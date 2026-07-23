@@ -1,5 +1,3 @@
-from typing import List
-
 class Solution:
     def low(self, nums, target):
         n = len(nums)
@@ -39,8 +37,7 @@ class Solution:
 
     def searchRange(self, nums: List[int], target: int) -> List[int]:
         lb = self.low(nums, target)
-        if lb == -1:
-            return [-1, -1]
+        
 
         hb = self.up(nums, target)
         return [lb, hb]
