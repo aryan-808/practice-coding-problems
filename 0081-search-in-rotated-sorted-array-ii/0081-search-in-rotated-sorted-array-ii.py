@@ -6,8 +6,7 @@ class Solution:
         while l<=h:
             m=(l+h)//2
             
-            if nums[m]== target:
-                return True
+            if nums[m]== target:return True
             if nums[l]==nums[m]==nums[h]:
                 l+=1
                 h-=1
@@ -20,8 +19,7 @@ class Solution:
             elif nums[l]<=nums[m]:
                 if nums[l]<=target<nums[m]:
                     h=m-1
-                else:
-                    l=m+1
+                else:l=m+1
         return False
 
 
