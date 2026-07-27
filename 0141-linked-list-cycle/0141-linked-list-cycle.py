@@ -6,25 +6,25 @@
 
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
-        t=head
-        a=set()
-        while t!=None:
-            if t in a:
-                return True
+        # t=head
+        # a=set()
+        # while t!=None:
+        #     if t in a:
+        #         return True
                
-            a.add(t)
-            t=t.next
+        #     a.add(t)
+        #     t=t.next
 
         
-        # s=head
-        # f=head
-        # while f!=None and f.next!=None:
+        s=head
+        f=head
+        while f!=None and f.next!=None:
             
-        #     s=s.next
-        #     f=f.next.next
-        #     if s==f:
-        #         return True
-        #     return False
+            s=s.next
+            f=f.next.next
+            if s==f:
+                return True
+        return False
             
 
         
