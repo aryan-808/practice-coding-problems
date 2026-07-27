@@ -6,12 +6,22 @@
 
 class Solution:
     def detectCycle(self, head: Optional[ListNode]) -> Optional[ListNode]:
-        t=head
-        s=set()
-        while t!=None:
-            if t in s:
-                return t
-            s.add(t)
-            t=t.next
-            
+        # t=head
+        # s=set()
+        # while t!=None:
+        #     if t in s:
+        #         return t
+        #     s.add(t)
+        #     t=t.next
+        s,f=head,head
+        while f!=None and f.next!=None:
+            s=s.next
+            f=f.next.next
+            if s==f:
+                s=head
+                while s!=f:
+                    s=s.next
+                    f=f.next
+                return s
+
         
