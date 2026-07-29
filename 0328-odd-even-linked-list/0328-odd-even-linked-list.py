@@ -1,6 +1,6 @@
 class Solution:
     def oddEvenList(self, head: Optional[ListNode]) -> Optional[ListNode]:
-        if head is None or head.next is None:
+        if head == None or head.next == None:
             return head
             
         odd=head
