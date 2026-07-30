@@ -3,7 +3,6 @@ class Solution:
         a=len(piles)
         l=1
         u=max(piles)
-        n=u
         while l<=u:
             m=(l+u)//2
             c=0
