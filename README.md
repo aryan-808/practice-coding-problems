@@ -108,4 +108,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/aryan-808/practice-coding-problems/tree/master/0206-reverse-linked-list) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/aryan-808/practice-coding-problems/tree/master/2220-minimum-bit-flips-to-convert-number) |
 <!---LeetCode Topics End-->
