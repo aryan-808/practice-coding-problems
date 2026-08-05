@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/aryan-808/practice-coding-problems/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/aryan-808/practice-coding-problems/tree/master/0073-set-matrix-zeroes) |
+| [0078-subsets](https://github.com/aryan-808/practice-coding-problems/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/aryan-808/practice-coding-problems/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/aryan-808/practice-coding-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/aryan-808/practice-coding-problems/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/aryan-808/practice-coding-problems/tree/master/0136-single-number) |
 | [1009-complement-of-base-10-integer](https://github.com/aryan-808/practice-coding-problems/tree/master/1009-complement-of-base-10-integer) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/aryan-808/practice-coding-problems/tree/master/2220-minimum-bit-flips-to-convert-number) |
@@ -122,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2839-check-if-strings-can-be-made-equal-with-operations-i](https://github.com/aryan-808/practice-coding-problems/tree/master/2839-check-if-strings-can-be-made-equal-with-operations-i) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/aryan-808/practice-coding-problems/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
