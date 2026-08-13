@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0022-generate-parentheses) |
 | [2839-check-if-strings-can-be-made-equal-with-operations-i](https://github.com/aryan-808/practice-coding-problems/tree/master/2839-check-if-strings-can-be-made-equal-with-operations-i) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
@@ -145,5 +146,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0022-generate-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
