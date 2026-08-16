@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/aryan-808/practice-coding-problems/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/aryan-808/practice-coding-problems/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/aryan-808/practice-coding-problems/tree/master/0875-koko-eating-bananas) |
+| [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
 | [0885-spiral-matrix-iii](https://github.com/aryan-808/practice-coding-problems/tree/master/0885-spiral-matrix-iii) |
 | [1260-shift-2d-grid](https://github.com/aryan-808/practice-coding-problems/tree/master/1260-shift-2d-grid) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/aryan-808/practice-coding-problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/aryan-808/practice-coding-problems/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/aryan-808/practice-coding-problems/tree/master/0048-rotate-image) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryan-808/practice-coding-problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/aryan-808/practice-coding-problems/tree/master/3536-maximum-product-of-two-digits) |
 ## Two Pointers
 |  |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/aryan-808/practice-coding-problems/tree/master/0053-maximum-subarray) |
+| [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -158,4 +161,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/aryan-808/practice-coding-problems/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
