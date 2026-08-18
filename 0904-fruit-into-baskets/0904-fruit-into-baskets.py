@@ -10,7 +10,7 @@ class Solution:
                 if has[fruits[l]]==0:
                     del has[fruits[l]]
                 l+=1
-            if len(has)<=2:
+            else:
                 ans=max(ans,r-l+1)
             r+=1
 
