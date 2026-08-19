@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/aryan-808/practice-coding-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aryan-808/practice-coding-problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0289-game-of-life](https://github.com/aryan-808/practice-coding-problems/tree/master/0289-game-of-life) |
+| [0455-assign-cookies](https://github.com/aryan-808/practice-coding-problems/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryan-808/practice-coding-problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/aryan-808/practice-coding-problems/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/aryan-808/practice-coding-problems/tree/master/0867-transpose-matrix) |
@@ -78,12 +79,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/aryan-808/practice-coding-problems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/aryan-808/practice-coding-problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0142-linked-list-cycle-ii) |
+| [0455-assign-cookies](https://github.com/aryan-808/practice-coding-problems/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/aryan-808/practice-coding-problems/tree/master/0876-middle-of-the-linked-list) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/aryan-808/practice-coding-problems/tree/master/0015-3sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aryan-808/practice-coding-problems/tree/master/0215-kth-largest-element-in-an-array) |
+| [0455-assign-cookies](https://github.com/aryan-808/practice-coding-problems/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryan-808/practice-coding-problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/aryan-808/practice-coding-problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
@@ -186,4 +189,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/aryan-808/practice-coding-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aryan-808/practice-coding-problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/aryan-808/practice-coding-problems/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/aryan-808/practice-coding-problems/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
