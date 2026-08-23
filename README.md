@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/aryan-808/practice-coding-problems/tree/master/0048-rotate-image) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryan-808/practice-coding-problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
+| [1927-sum-game](https://github.com/aryan-808/practice-coding-problems/tree/master/1927-sum-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/aryan-808/practice-coding-problems/tree/master/3536-maximum-product-of-two-digits) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/aryan-808/practice-coding-problems/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## Two Pointers
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0022-generate-parentheses) |
+| [1927-sum-game](https://github.com/aryan-808/practice-coding-problems/tree/master/1927-sum-game) |
 | [2839-check-if-strings-can-be-made-equal-with-operations-i](https://github.com/aryan-808/practice-coding-problems/tree/master/2839-check-if-strings-can-be-made-equal-with-operations-i) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/aryan-808/practice-coding-problems/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
+| [1927-sum-game](https://github.com/aryan-808/practice-coding-problems/tree/master/1927-sum-game) |
 ## Zero-Sum Game
 |  |
 | ------- |
@@ -204,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/aryan-808/practice-coding-problems/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/aryan-808/practice-coding-problems/tree/master/0860-lemonade-change) |
+| [1927-sum-game](https://github.com/aryan-808/practice-coding-problems/tree/master/1927-sum-game) |
 ## Quicksort
 |  |
 | ------- |
