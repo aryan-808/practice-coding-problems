@@ -18,7 +18,8 @@ class Solution:
             return True
         if left_sum+ 4.5*(left_q) ==right_sum+4.5*(right_q):
             return False
-        return True        
+        else:
+            return True        
 
         
         
