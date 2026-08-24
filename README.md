@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0885-spiral-matrix-iii](https://github.com/aryan-808/practice-coding-problems/tree/master/0885-spiral-matrix-iii) |
 | [1260-shift-2d-grid](https://github.com/aryan-808/practice-coding-problems/tree/master/1260-shift-2d-grid) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/aryan-808/practice-coding-problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3324-find-the-sequence-of-strings-appeared-on-the-screen](https://github.com/aryan-808/practice-coding-problems/tree/master/3324-find-the-sequence-of-strings-appeared-on-the-screen) |
 ## Hash Table
 |  |
 | ------- |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2839-check-if-strings-can-be-made-equal-with-operations-i](https://github.com/aryan-808/practice-coding-problems/tree/master/2839-check-if-strings-can-be-made-equal-with-operations-i) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/aryan-808/practice-coding-problems/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3324-find-the-sequence-of-strings-appeared-on-the-screen](https://github.com/aryan-808/practice-coding-problems/tree/master/3324-find-the-sequence-of-strings-appeared-on-the-screen) |
 ## Backtracking
 |  |
 | ------- |
