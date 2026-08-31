@@ -1,25 +1,32 @@
+# Definition for singly-linked list.
+# class ListNode:
+#     def __init__(self, val=0, next=None):
+#         self.val = val
+#         self.next = next
 class Solution:
     def nodesBetweenCriticalPoints(self, head: Optional[ListNode]) -> List[int]:
         first=-1
-        rec=-1
-        midi=float("inf")
-        pos=1
+        last=-1
+        pos=0
+        mini=float("inf")
         prev=head
-        temp=prev.next
-        nxt=temp.next
+        curr=prev.next
+        nxt=curr.next
         while nxt:
-            if prev.val > temp.val < nxt.val or prev.val <temp.val > nxt.val:
-                if first==-1:
+            if prev.val>curr.val<nxt.val or prev.val<curr.val>nxt.val:
+                if first==-1 :
                     first=pos
                 else:
-                    midi=min(midi,pos-rec)
-                rec=pos
+                    mini=min(mini,pos-last)
+                last=pos
+
             pos+=1
-            prev=temp
-            temp=nxt
+            prev=curr
+            curr=nxt
             nxt=nxt.next
-        if first==-1 or first==rec:
-            return [-1,-1]
         maxi=0
-        maxi=max(maxi,rec-first)
-        return [midi,maxi]
+        if first==-1 or first==last:
+            return[-1,-1]
+        maxi=max(maxi,last-first)
+        return [mini,maxi]
+        
