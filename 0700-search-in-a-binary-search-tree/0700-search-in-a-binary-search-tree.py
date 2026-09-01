@@ -12,10 +12,7 @@ class Solution:
             if node.val==val:
                 return node
             if val<node.val:
-
-                left=solve(node.left)
-                if left:
-                    return left
-            right=solve(node.right)
-            return right
+                return solve(node.left)
+            return solve(node.right)
+                    
         return solve(root)
