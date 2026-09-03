@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0022-generate-parentheses) |
 | [0040-combination-sum-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/aryan-808/practice-coding-problems/tree/master/0078-subsets) |
+| [0095-unique-binary-search-trees-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0095-unique-binary-search-trees-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/aryan-808/practice-coding-problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0055-jump-game) |
+| [0095-unique-binary-search-trees-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0095-unique-binary-search-trees-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aryan-808/practice-coding-problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
 ## Bracket Sequences
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aryan-808/practice-coding-problems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0095-unique-binary-search-trees-ii) |
 | [0110-balanced-binary-tree](https://github.com/aryan-808/practice-coding-problems/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aryan-808/practice-coding-problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0450-delete-node-in-a-bst](https://github.com/aryan-808/practice-coding-problems/tree/master/0450-delete-node-in-a-bst) |
@@ -274,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aryan-808/practice-coding-problems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0095-unique-binary-search-trees-ii) |
 | [0110-balanced-binary-tree](https://github.com/aryan-808/practice-coding-problems/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aryan-808/practice-coding-problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0450-delete-node-in-a-bst](https://github.com/aryan-808/practice-coding-problems/tree/master/0450-delete-node-in-a-bst) |
@@ -288,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0095-unique-binary-search-trees-ii) |
 | [0450-delete-node-in-a-bst](https://github.com/aryan-808/practice-coding-problems/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/aryan-808/practice-coding-problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/aryan-808/practice-coding-problems/tree/master/0701-insert-into-a-binary-search-tree) |
