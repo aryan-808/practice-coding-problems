@@ -6,17 +6,22 @@
 #         self.right = right
 class Solution:
     def isValidBST(self, root: Optional[TreeNode]) -> bool:
-        def solve(node,low,high):
+        prev=float("-inf")
+        def solve(node):
+            nonlocal prev
             if node==None:
                 return True
-            if not low<node.val<high:
+            left=solve(node.left)
+            if left is False:
                 return False
-            left=solve(node.left,low,node.val)
-            if left==False:
+            if node.val<=prev:
                 return False
-            right=solve(node.right,node.val,high)
-            if right==False:
+            prev=node.val
+            right=solve(node.right)
+            if right is False:
                 return False
+            
+            
             return True
-        return solve(root,float("-inf"),float("inf"))
+        return solve(root)
         
