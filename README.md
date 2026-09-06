@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0032-longest-valid-parentheses) |
+| [0115-distinct-subsequences](https://github.com/aryan-808/practice-coding-problems/tree/master/0115-distinct-subsequences) |
 | [1927-sum-game](https://github.com/aryan-808/practice-coding-problems/tree/master/1927-sum-game) |
 | [2839-check-if-strings-can-be-made-equal-with-operations-i](https://github.com/aryan-808/practice-coding-problems/tree/master/2839-check-if-strings-can-be-made-equal-with-operations-i) |
 | [2840-check-if-strings-can-be-made-equal-with-operations-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/2840-check-if-strings-can-be-made-equal-with-operations-ii) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/aryan-808/practice-coding-problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0055-jump-game) |
 | [0095-unique-binary-search-trees-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0095-unique-binary-search-trees-ii) |
+| [0115-distinct-subsequences](https://github.com/aryan-808/practice-coding-problems/tree/master/0115-distinct-subsequences) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aryan-808/practice-coding-problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
 ## Bracket Sequences
