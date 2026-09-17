@@ -30,7 +30,17 @@ class Solution:
         #         left = pivot_index + 1
         #     else:
         #         right = pivot_index - 1
-        nums=sorted(nums)
-        return nums[-k]
+        
+
+
+        arr=[]
+        n=len(nums)
+        for i in range(k):
+            heapq.heappush(arr,nums[i])
+        for i in range(k,n):
+            if nums[i]>arr[0]:
+                heapq.heappop(arr)
+                heapq.heappush(arr,nums[i])
+        return arr[0]
         
     
