@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
 | [0885-spiral-matrix-iii](https://github.com/aryan-808/practice-coding-problems/tree/master/0885-spiral-matrix-iii) |
 | [0904-fruit-into-baskets](https://github.com/aryan-808/practice-coding-problems/tree/master/0904-fruit-into-baskets) |
+| [0994-rotting-oranges](https://github.com/aryan-808/practice-coding-problems/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/aryan-808/practice-coding-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1260-shift-2d-grid](https://github.com/aryan-808/practice-coding-problems/tree/master/1260-shift-2d-grid) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aryan-808/practice-coding-problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0835-image-overlap](https://github.com/aryan-808/practice-coding-problems/tree/master/0835-image-overlap) |
 | [0867-transpose-matrix](https://github.com/aryan-808/practice-coding-problems/tree/master/0867-transpose-matrix) |
 | [0885-spiral-matrix-iii](https://github.com/aryan-808/practice-coding-problems/tree/master/0885-spiral-matrix-iii) |
+| [0994-rotting-oranges](https://github.com/aryan-808/practice-coding-problems/tree/master/0994-rotting-oranges) |
 | [1260-shift-2d-grid](https://github.com/aryan-808/practice-coding-problems/tree/master/1260-shift-2d-grid) |
 ## Simulation
 |  |
@@ -391,4 +393,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1401-circle-and-rectangle-overlapping](https://github.com/aryan-808/practice-coding-problems/tree/master/1401-circle-and-rectangle-overlapping) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/aryan-808/practice-coding-problems/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
