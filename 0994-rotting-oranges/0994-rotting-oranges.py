@@ -21,7 +21,7 @@ class Solution:
                         if j > 0 and grid[i][j-1] == 1:
                             frid[i][j-1] = 2
                             changed = True
-            if not changed:
+            if changed!=True:
                 break
             grid = frid
             c += 1
