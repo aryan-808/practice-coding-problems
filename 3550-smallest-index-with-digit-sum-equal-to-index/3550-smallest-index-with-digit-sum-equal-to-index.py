@@ -1,6 +1,5 @@
 class Solution:
     def smallestIndex(self, nums: List[int]) -> int:
-        
         for i in range(0,len(nums)):
             b=0
             if nums[i]<10:
@@ -12,7 +11,9 @@ class Solution:
                     a=q%10
                     b+=a
                     q=q//10
-                if b==i:
+                if i==b:
                     return i
-                    
         return -1
+
+
+                
