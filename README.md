@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/aryan-808/practice-coding-problems/tree/master/0289-game-of-life) |
 | [0324-wiggle-sort-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0324-wiggle-sort-ii) |
 | [0455-assign-cookies](https://github.com/aryan-808/practice-coding-problems/tree/master/0455-assign-cookies) |
+| [0542-01-matrix](https://github.com/aryan-808/practice-coding-problems/tree/master/0542-01-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryan-808/practice-coding-problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/aryan-808/practice-coding-problems/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/aryan-808/practice-coding-problems/tree/master/0733-flood-fill) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/aryan-808/practice-coding-problems/tree/master/0073-set-matrix-zeroes) |
 | [0289-game-of-life](https://github.com/aryan-808/practice-coding-problems/tree/master/0289-game-of-life) |
+| [0542-01-matrix](https://github.com/aryan-808/practice-coding-problems/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/aryan-808/practice-coding-problems/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/aryan-808/practice-coding-problems/tree/master/0835-image-overlap) |
 | [0867-transpose-matrix](https://github.com/aryan-808/practice-coding-problems/tree/master/0867-transpose-matrix) |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0095-unique-binary-search-trees-ii) |
 | [0115-distinct-subsequences](https://github.com/aryan-808/practice-coding-problems/tree/master/0115-distinct-subsequences) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aryan-808/practice-coding-problems/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0542-01-matrix](https://github.com/aryan-808/practice-coding-problems/tree/master/0542-01-matrix) |
 | [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0940-distinct-subsequences-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aryan-808/practice-coding-problems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -407,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0542-01-matrix](https://github.com/aryan-808/practice-coding-problems/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/aryan-808/practice-coding-problems/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/aryan-808/practice-coding-problems/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
