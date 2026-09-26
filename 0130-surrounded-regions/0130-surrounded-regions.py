@@ -1,39 +1,36 @@
 class Solution:
     def solve(self, board: list[list[str]]) -> None:
-        """
-        Do not return anything, modify board in-place instead.
-        """
-        if not board or not board[0]:
-            return
-        
-        m = len(board)
-        n = len(board[0])
-        visit = [[0] * n for _ in range(m)]
-        
-        def dfs(r, c):
-            if r < 0 or c < 0 or r >= m or c >= n:
-                return
-            if board[r][c] == "X" or visit[r][c] == 1:
-                return
+        row = len(board)
+        col = len(board[0])
+        visited = [[0 for _ in range(col)] for _ in range(row) ]
+
+        queue = deque([])
+
+        for i in range(row):
+            for j in range(col):
+                if i == 0 or i == row-1 or j == 0 or j == col-1:
+                    if board[i][j] == 'O':
+                        visited[i][j] = 1
+                        queue.append((i, j))
+
+        directions = [(1,0), (-1, 0), (0,1), (0, -1)]
+
+        while queue:
+            u, v = queue.popleft()
+
+            for dr, dc in directions:
+                nr = dr + u
+                nc = dc + v
+
+                # valid 
+                if nr >=0 and nr < row and nc >= 0 and nc < col:
+                    if board[nr][nc] == "O" and visited[nr][nc] == 0:
+                        queue.append((nr, nc))
+                        visited[nr][nc] = 1
+
+
+        for i in range(row):
+            for j in range(col):
+                if visited[i][j] == 0 and board[i][j] == "O":
+                    board[i][j] = "X"
             
-            visit[r][c] = 1  # Fixed: use assignment
-            
-            dfs(r - 1, c)
-            dfs(r, c - 1)
-            dfs(r + 1, c)
-            dfs(r, c + 1)
-            
-        # Step 1: DFS from boundary 'O's
-        for i in range(m):
-            for j in range(n):
-                if i == 0 or j == 0 or i == m - 1 or j == n - 1:
-                    if board[i][j] == "O" and visit[i][j] == 0:
-                        dfs(i, j)
-                        
-        # Step 2: Flip surrounded 'O's to 'X's
-        for r in range(m):
-            for c in range(n):
-                # If it is 'O' and NOT visited from the border, it's surrounded
-                if board[r][c] == "O" and visit[r][c] == 0:
-                    board[r][c] = "X"  # Fixed: use assignment
-        return
