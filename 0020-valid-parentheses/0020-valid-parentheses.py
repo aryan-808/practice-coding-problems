@@ -13,5 +13,7 @@ class Solution:
                 ch=stack.pop()
                 if (s[i]==")"and ch!="(") or (s[i]=="}" and ch!="{") or (s[i]=="]" and ch!="["):
                     return False
-        return len(stack)==0
+        if stack:
+            return False
+        return True
             
