@@ -1,20 +1,16 @@
 class Solution:
     def longestValidParentheses(self, s: str) -> int:
-        if len(s)==0:
-            return 0
-        ans=0
-        stack = [-1]
-
-        for i in range(len(s)):
-
-            if s[i] == "(":
+        n=len(s)
+        maxi=0
+        stack=[-1]
+        for i in range(0,n):
+            if s[i]=="(":
                 stack.append(i)
-
             else:
                 stack.pop()
-
-                if len(stack) == 0:
-                    stack.append(i)
+                if stack:
+                    curr=i- stack[-1]
+                    maxi=max(maxi,curr)
                 else:
-                    ans = max(ans, i - stack[-1])
-        return ans
+                    stack.append(i)
+        return maxi    
