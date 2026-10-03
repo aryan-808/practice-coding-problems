@@ -4,7 +4,7 @@ class Solution:
         # maxi=0
         # stack=[-1]
         # for i in range(0,n):
-        #     if s[i]=="(":
+        #     if s[i]=="(":                #  good in TC coz one pass but stack space
         #         stack.append(i)
         #     else:
         #         stack.pop()
@@ -18,7 +18,7 @@ class Solution:
         a,b=0,0
         c=0
         n=len(s)
-        for i in range(n):
+        for i in range(n):    # good in SC coz no stack space but 2 whole pases
             if s[i]=="(":
                 a+=1
             if s[i]==")":
