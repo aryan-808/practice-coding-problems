@@ -4,7 +4,7 @@ class Solution:
         total=0
         for i in range(len(s)):
             if s[i]=="(":
-                if total>0:
+                if total:
                     ans.append(s[i])
                 total+=1
             else:
