@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/aryan-808/practice-coding-problems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/aryan-808/practice-coding-problems/tree/master/3886-sum-of-sortable-integers) |
+| [3942-minimum-operations-to-sort-a-permutation](https://github.com/aryan-808/practice-coding-problems/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Matrix
 |  |
 | ------- |
