@@ -1,15 +1,25 @@
 class Solution:
-    def closedIsland(self, grid: list[list[int]]) -> int:
-        m, n = len(grid), len(grid[0])
-
-        def closed(i, j): 
-            if not (0 <= i < m and 0 <= j < n):
-                return False  
-            if grid[i][j]:
-                return True  
-            grid[i][j] = 1  
-            return closed(i + 1, j) & closed(i - 1, j) & closed(i, j + 1) & closed(i, j - 1)  
-        return sum(closed(i, j) for i, j in product(range(m), range(n)) if not grid[i][j])
-
-         
+    def closedIsland(self, grid: List[List[int]]) -> int:
+        rows, cols = len(grid), len(grid[0])
+        count = 0
         
+        def dfs(i, j):
+            if i < 0 or j < 0 or i >= rows or j >= cols:
+                return False
+            if grid[i][j] == 1:
+                return True
+            grid[i][j] = 1 # mark as visited
+            left = dfs(i, j-1)
+            right = dfs(i, j+1)
+            up = dfs(i-1, j)
+            down = dfs(i+1, j)
+            return left and right and up and down
+        
+        for i in range(rows):
+            for j in range(cols):
+                if grid[i][j] == 0 and dfs(i, j):
+                    count += 1
+        
+        return count
+
+
