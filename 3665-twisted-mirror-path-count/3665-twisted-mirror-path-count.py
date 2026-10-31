@@ -21,5 +21,5 @@ class Solution:
                 r=solve(i,j+1,0,1)
                 d=solve(i+1,j,1,0)
                 return (r+d)%x
-        t=solve(0,0,1,0)
+        t=solve(0,0,0,0)
         return t%x
