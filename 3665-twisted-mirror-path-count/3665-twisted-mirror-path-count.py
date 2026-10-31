@@ -10,7 +10,6 @@ class Solution:
             if i==m-1 and j==n-1:
                 return 1
             if grid[i][j]==1:
-                ni,nj,ndi,ndj=i,j,di,dj
                 if di==1 and dj==0:
                     ni,nj=i,j+1
                     ndi,ndj=0,1
