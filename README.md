@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/aryan-808/practice-coding-problems/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/aryan-808/practice-coding-problems/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/aryan-808/practice-coding-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0169-majority-element](https://github.com/aryan-808/practice-coding-problems/tree/master/0169-majority-element) |
 | [0174-dungeon-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0174-dungeon-game) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aryan-808/practice-coding-problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0289-game-of-life](https://github.com/aryan-808/practice-coding-problems/tree/master/0289-game-of-life) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/aryan-808/practice-coding-problems/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/aryan-808/practice-coding-problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/aryan-808/practice-coding-problems/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/aryan-808/practice-coding-problems/tree/master/0187-repeated-dna-sequences) |
 | [0904-fruit-into-baskets](https://github.com/aryan-808/practice-coding-problems/tree/master/0904-fruit-into-baskets) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aryan-808/practice-coding-problems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/aryan-808/practice-coding-problems/tree/master/0015-3sum) |
+| [0169-majority-element](https://github.com/aryan-808/practice-coding-problems/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aryan-808/practice-coding-problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0324-wiggle-sort-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0324-wiggle-sort-ii) |
 | [0455-assign-cookies](https://github.com/aryan-808/practice-coding-problems/tree/master/0455-assign-cookies) |
@@ -217,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/aryan-808/practice-coding-problems/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/aryan-808/practice-coding-problems/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/aryan-808/practice-coding-problems/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aryan-808/practice-coding-problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0324-wiggle-sort-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0324-wiggle-sort-ii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryan-808/practice-coding-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -407,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/aryan-808/practice-coding-problems/tree/master/0169-majority-element) |
 | [1267-count-servers-that-communicate](https://github.com/aryan-808/practice-coding-problems/tree/master/1267-count-servers-that-communicate) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/aryan-808/practice-coding-problems/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Enumeration
@@ -588,4 +593,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/aryan-808/practice-coding-problems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aryan-808/practice-coding-problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
