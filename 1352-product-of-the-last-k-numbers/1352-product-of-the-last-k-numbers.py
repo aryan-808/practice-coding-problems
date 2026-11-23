@@ -11,6 +11,5 @@ class ProductOfNumbers:
         if k>n:
             return 0
         x=math.prod(self.stack)
-        z=self.stack[:n-k]
-        y=math.prod(z)
+        y=math.prod(self.stack[:n-k])
         return x//y
