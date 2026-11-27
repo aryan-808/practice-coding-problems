@@ -1,5 +1,3 @@
-from collections import Counter
-
 class Solution:
     def smallestUniqueSubarray(self, nums: List[int]) -> int:
         def solve(k):
