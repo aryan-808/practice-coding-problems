@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
 | [0885-spiral-matrix-iii](https://github.com/aryan-808/practice-coding-problems/tree/master/0885-spiral-matrix-iii) |
 | [0904-fruit-into-baskets](https://github.com/aryan-808/practice-coding-problems/tree/master/0904-fruit-into-baskets) |
+| [0990-satisfiability-of-equality-equations](https://github.com/aryan-808/practice-coding-problems/tree/master/0990-satisfiability-of-equality-equations) |
 | [0994-rotting-oranges](https://github.com/aryan-808/practice-coding-problems/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/aryan-808/practice-coding-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1254-number-of-closed-islands](https://github.com/aryan-808/practice-coding-problems/tree/master/1254-number-of-closed-islands) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aryan-808/practice-coding-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0940-distinct-subsequences-ii) |
+| [0990-satisfiability-of-equality-equations](https://github.com/aryan-808/practice-coding-problems/tree/master/0990-satisfiability-of-equality-equations) |
 | [1021-remove-outermost-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/aryan-808/practice-coding-problems/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -466,6 +468,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/aryan-808/practice-coding-problems/tree/master/0130-surrounded-regions) |
+| [0990-satisfiability-of-equality-equations](https://github.com/aryan-808/practice-coding-problems/tree/master/0990-satisfiability-of-equality-equations) |
 | [1254-number-of-closed-islands](https://github.com/aryan-808/practice-coding-problems/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/aryan-808/practice-coding-problems/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryan-808/practice-coding-problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -631,6 +634,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0990-satisfiability-of-equality-equations](https://github.com/aryan-808/practice-coding-problems/tree/master/0990-satisfiability-of-equality-equations) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/aryan-808/practice-coding-problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
