@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aryan-808/practice-coding-problems/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/aryan-808/practice-coding-problems/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/aryan-808/practice-coding-problems/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/aryan-808/practice-coding-problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0142-linked-list-cycle-ii) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/aryan-808/practice-coding-problems/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/aryan-808/practice-coding-problems/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/aryan-808/practice-coding-problems/tree/master/0048-rotate-image) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aryan-808/practice-coding-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/aryan-808/practice-coding-problems/tree/master/0008-string-to-integer-atoi) |
+| [0013-roman-to-integer](https://github.com/aryan-808/practice-coding-problems/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0032-longest-valid-parentheses) |
