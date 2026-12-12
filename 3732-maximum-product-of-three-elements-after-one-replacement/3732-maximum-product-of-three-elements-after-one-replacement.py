@@ -4,4 +4,6 @@ class Solution:
         nums=[abs(x) for x in nums]
         nums.sort()
         return (10**5)*(nums[-1]*nums[-2])
+
+        
         
