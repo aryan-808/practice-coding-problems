@@ -1,17 +1,13 @@
 class Solution:
     def isPrefixString(self, s: str, words: list[str]) -> bool:
-        n=len(s)
-        i=0
-        for x in words:
-            for a in x:
-                if i<n and s[i]==a:
-                    i+=1
-                else:
-                    return False
-            if i==n:
+        p=""
+        for i in words:
+            p+=i
+            if p==s:
                 return True
+            if len(p)>len(s):
+                return False
         return False
-
 
         
 
