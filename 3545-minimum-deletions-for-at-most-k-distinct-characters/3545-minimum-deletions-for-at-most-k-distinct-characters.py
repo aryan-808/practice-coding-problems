@@ -4,12 +4,11 @@ class Solution:
         for i in range(len(s)):
             has[s[i]]=has.get(s[i],0)+1
 
-        has1=sorted(has.values())
+        has1=sorted(has.items(),key=lambda x:x[1])
         d=len(has)-k
         if d<=0:
             return 0
-        else:
-            return sum(has1[:d])
+        return sum(x[1] for x in has1[:d])
             
 
         
