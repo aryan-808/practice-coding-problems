@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/aryan-808/practice-coding-problems/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/aryan-808/practice-coding-problems/tree/master/0187-repeated-dna-sequences) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/aryan-808/practice-coding-problems/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0904-fruit-into-baskets](https://github.com/aryan-808/practice-coding-problems/tree/master/0904-fruit-into-baskets) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aryan-808/practice-coding-problems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/aryan-808/practice-coding-problems/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/aryan-808/practice-coding-problems/tree/master/0115-distinct-subsequences) |
 | [0187-repeated-dna-sequences](https://github.com/aryan-808/practice-coding-problems/tree/master/0187-repeated-dna-sequences) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/aryan-808/practice-coding-problems/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/aryan-808/practice-coding-problems/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0856-score-of-parentheses](https://github.com/aryan-808/practice-coding-problems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aryan-808/practice-coding-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0940-distinct-subsequences-ii) |
@@ -374,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/aryan-808/practice-coding-problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0174-dungeon-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0174-dungeon-game) |
 | [0542-01-matrix](https://github.com/aryan-808/practice-coding-problems/tree/master/0542-01-matrix) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/aryan-808/practice-coding-problems/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0877-stone-game](https://github.com/aryan-808/practice-coding-problems/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/aryan-808/practice-coding-problems/tree/master/0940-distinct-subsequences-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aryan-808/practice-coding-problems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
